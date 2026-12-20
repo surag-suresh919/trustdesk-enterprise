@@ -17,7 +17,10 @@ services:
       pip install torch --index-url https://download.pytorch.org/whl/cpu &&
       pip install -r requirements.txt &&
       python -c "from sentence_transformers import SentenceTransformer; SentenceTransformer('sentence-transformers/all-MiniLM-L6-v2')"
-    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    startCommand: >-
+      python -m scripts.seed_database &&
+      python -u -m scripts.ingest_policies &&
+      uvicorn app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     envVars:
       - key: PYTHON_VERSION
@@ -46,6 +49,6 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.11.9
-      # Public backend URL; change it if Render assigns a different subdomain
+      # Render-assigned public URL of trustdesk-backend
       - key: TRUSTDESK_API_URL
-        value: https://trustdesk-backend.onrender.com
+        value: https://trustdesk-backend-25mb.onrender.com
