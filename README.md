@@ -261,9 +261,9 @@ python -m streamlit run frontend/app.py
 
 | Application | URL |
 |---|---|
-| Streamlit dashboard | http://localhost:8501 |
-| FastAPI Swagger UI | http://127.0.0.1:8000/docs |
-| OpenAPI schema | http://127.0.0.1:8000/openapi.json |
+| Streamlit dashboard | https://trustdesk-frontend-8x3q.onrender.com/ |
+| FastAPI Swagger UI | https://trustdesk-backend-25mb.onrender.com/docs |
+| OpenAPI schema | https://trustdesk-backend-25mb.onrender.com/openapi.json |
 
 The first embedding model load may require an internet connection and additional startup time. Gemini requests require network access and available API quota.
 
