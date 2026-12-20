@@ -1,0 +1,162 @@
+[
+  {
+    "order_id": "ord_5001",
+    "customer_id": "cus_1001",
+    "status": "delivered",
+    "placed_at": "2026-03-01T10:00:00Z",
+    "delivered_at": "2026-03-08T15:20:00Z",
+    "eligible_return_until": "2026-04-07T15:20:00Z",
+    "total": 79.99,
+    "currency": "USD",
+    "payment_status": "paid",
+    "tracking_number": "TRK-5001-IN",
+    "items": [
+      {
+        "sku": "BG-AIRPODS-01",
+        "name": "BlueBuds Air",
+        "quantity": 1,
+        "unit_price": 79.99
+      }
+    ]
+  },
+  {
+    "order_id": "ord_5002",
+    "customer_id": "cus_1002",
+    "status": "in_transit",
+    "placed_at": "2026-03-09T12:10:00Z",
+    "delivered_at": null,
+    "eligible_return_until": null,
+    "total": 42.5,
+    "currency": "USD",
+    "payment_status": "paid",
+    "tracking_number": "TRK-5002-US",
+    "items": [
+      {
+        "sku": "BG-CABLE-02",
+        "name": "USB-C Charge Cable",
+        "quantity": 1,
+        "unit_price": 42.5
+      }
+    ]
+  },
+  {
+    "order_id": "ord_5003",
+    "customer_id": "cus_1003",
+    "status": "delivered",
+    "placed_at": "2025-12-15T09:00:00Z",
+    "delivered_at": "2025-12-20T11:00:00Z",
+    "eligible_return_until": "2026-01-19T11:00:00Z",
+    "total": 129.0,
+    "currency": "USD",
+    "payment_status": "paid",
+    "tracking_number": "TRK-5003-IN",
+    "items": [
+      {
+        "sku": "BG-SPEAKER-03",
+        "name": "BlueBuds Mini Speaker",
+        "quantity": 1,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "order_id": "ord_5004",
+    "customer_id": "cus_1004",
+    "status": "delivered",
+    "placed_at": "2026-02-18T08:30:00Z",
+    "delivered_at": "2026-02-24T17:05:00Z",
+    "eligible_return_until": "2026-03-26T17:05:00Z",
+    "total": 54.0,
+    "currency": "EUR",
+    "payment_status": "paid",
+    "tracking_number": "TRK-5004-ES",
+    "items": [
+      {
+        "sku": "BG-CASE-04",
+        "name": "BlueBuds Case",
+        "quantity": 2,
+        "unit_price": 27.0
+      }
+    ]
+  },
+  {
+    "order_id": "ord_5005",
+    "customer_id": "cus_1005",
+    "status": "delivered",
+    "placed_at": "2026-03-02T13:00:00Z",
+    "delivered_at": "2026-03-06T09:40:00Z",
+    "eligible_return_until": "2026-04-05T09:40:00Z",
+    "total": 19.99,
+    "currency": "USD",
+    "payment_status": "paid",
+    "tracking_number": "TRK-5005-NG",
+    "items": [
+      {
+        "sku": "BG-TIPS-05",
+        "name": "Replacement Ear Tips",
+        "quantity": 1,
+        "unit_price": 19.99
+      }
+    ]
+  },
+  {
+    "order_id": "ord_5006",
+    "customer_id": "cus_1006",
+    "status": "delivered",
+    "placed_at": "2026-03-04T07:15:00Z",
+    "delivered_at": "2026-03-09T12:00:00Z",
+    "eligible_return_until": "2026-04-08T12:00:00Z",
+    "total": 89.0,
+    "currency": "GBP",
+    "payment_status": "paid",
+    "tracking_number": "TRK-5006-GB",
+    "items": [
+      {
+        "sku": "BG-AIRPODS-01",
+        "name": "BlueBuds Air",
+        "quantity": 1,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "order_id": "ord_5007",
+    "customer_id": "cus_1007",
+    "status": "delivered",
+    "placed_at": "2026-02-10T10:00:00Z",
+    "delivered_at": "2026-02-14T16:30:00Z",
+    "eligible_return_until": "2026-03-16T16:30:00Z",
+    "total": 79.99,
+    "currency": "EUR",
+    "payment_status": "paid",
+    "tracking_number": "TRK-5007-DE",
+    "items": [
+      {
+        "sku": "BG-AIRPODS-01",
+        "name": "BlueBuds Air",
+        "quantity": 1,
+        "unit_price": 79.99
+      }
+    ]
+  },
+  {
+    "order_id": "ord_5008",
+    "customer_id": "cus_1008",
+    "status": "processing",
+    "placed_at": "2026-03-11T01:20:00Z",
+    "delivered_at": null,
+    "eligible_return_until": null,
+    "total": 15.0,
+    "currency": "JPY",
+    "payment_status": "authorized",
+    "tracking_number": null,
+    "items": [
+      {
+        "sku": "BG-STICKER-08",
+        "name": "BlueGears Sticker Pack",
+        "quantity": 1,
+        "unit_price": 15.0
+      }
+    ]
+  }
+]

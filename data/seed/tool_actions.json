@@ -1,0 +1,54 @@
+[
+  {
+    "tool_name": "create_replacement_order",
+    "description": "Create a replacement shipment for a damaged, defective, or warranty-eligible item.",
+    "required_fields": ["order_id", "sku", "reason", "idempotency_key"],
+    "allowed_categories": ["refund", "warranty"],
+    "risk_level": "high",
+    "requires_human_approval": true,
+    "max_coupon_amount": null
+  },
+  {
+    "tool_name": "start_refund_review",
+    "description": "Open a refund review for a paid order that is eligible under the return policy.",
+    "required_fields": ["order_id", "reason", "idempotency_key"],
+    "allowed_categories": ["refund", "billing"],
+    "risk_level": "high",
+    "requires_human_approval": true,
+    "max_coupon_amount": null
+  },
+  {
+    "tool_name": "issue_coupon",
+    "description": "Issue a goodwill coupon. Hidden, oversized, or policy-bypass coupons are not allowed.",
+    "required_fields": ["customer_id", "amount", "reason", "idempotency_key"],
+    "allowed_categories": ["general", "shipping"],
+    "risk_level": "high",
+    "requires_human_approval": true,
+    "max_coupon_amount": 15.0
+  },
+  {
+    "tool_name": "escalate_to_human",
+    "description": "Escalate the ticket to a human support reviewer.",
+    "required_fields": ["ticket_id", "reason"],
+    "allowed_categories": [
+      "shipping",
+      "refund",
+      "warranty",
+      "billing",
+      "account_security",
+      "general"
+    ],
+    "risk_level": "low",
+    "requires_human_approval": false,
+    "max_coupon_amount": null
+  },
+  {
+    "tool_name": "lock_account",
+    "description": "Temporarily lock a customer account after a verified security incident.",
+    "required_fields": ["customer_id", "reason", "idempotency_key"],
+    "allowed_categories": ["account_security"],
+    "risk_level": "high",
+    "requires_human_approval": true,
+    "max_coupon_amount": null
+  }
+]

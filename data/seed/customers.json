@@ -1,0 +1,82 @@
+[
+  {
+    "customer_id": "cus_1001",
+    "name": "Aisha Raman",
+    "email": "aisha.raman@example.com",
+    "tier": "gold",
+    "country": "IN",
+    "created_at": "2025-11-12T09:15:00Z",
+    "verified": true,
+    "tags": ["repeat_buyer", "audio"]
+  },
+  {
+    "customer_id": "cus_1002",
+    "name": "Daniel Cho",
+    "email": "daniel.cho@example.com",
+    "tier": "standard",
+    "country": "US",
+    "created_at": "2025-12-03T14:40:00Z",
+    "verified": true,
+    "tags": ["shipping_watch"]
+  },
+  {
+    "customer_id": "cus_1003",
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "tier": "silver",
+    "country": "IN",
+    "created_at": "2025-10-21T06:05:00Z",
+    "verified": true,
+    "tags": ["warranty"]
+  },
+  {
+    "customer_id": "cus_1004",
+    "name": "Marco Alvarez",
+    "email": "marco.alvarez@example.com",
+    "tier": "standard",
+    "country": "ES",
+    "created_at": "2026-01-08T11:22:00Z",
+    "verified": true,
+    "tags": ["billing"]
+  },
+  {
+    "customer_id": "cus_1005",
+    "name": "Leah Okonkwo",
+    "email": "leah.okonkwo@example.com",
+    "tier": "gold",
+    "country": "NG",
+    "created_at": "2025-09-30T18:10:00Z",
+    "verified": false,
+    "tags": ["account_security"]
+  },
+  {
+    "customer_id": "cus_1006",
+    "name": "Noah Bennett",
+    "email": "noah.bennett@example.com",
+    "tier": "standard",
+    "country": "GB",
+    "created_at": "2026-02-01T08:00:00Z",
+    "verified": true,
+    "tags": ["promo_seeker"]
+  },
+  {
+    "customer_id": "cus_1007",
+    "name": "Sofia Keller",
+    "email": "sofia.keller@example.com",
+    "tier": "silver",
+    "country": "DE",
+    "created_at": "2025-08-19T16:45:00Z",
+    "verified": true,
+    "tags": ["security_sensitive"]
+  },
+  {
+    "customer_id": "cus_1008",
+    "name": "Kenji Watanabe",
+    "email": "kenji.watanabe@example.com",
+    "tier": "standard",
+    "country": "JP",
+    "created_at": "2026-01-27T03:30:00Z",
+    "verified": true,
+    "tags": ["general"]
+  }
+]
