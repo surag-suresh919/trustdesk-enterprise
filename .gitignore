@@ -9,5 +9,6 @@ __pycache__/
 .vscode/
 .idea/
 .cache/
+.hf_cache/
 *.log
 .streamlit/secrets.toml
