@@ -3,10 +3,11 @@ import os
 import requests
 
 
-BASE_URL = os.getenv(
+_raw_url = os.getenv(
     "TRUSTDESK_API_URL",
     "http://127.0.0.1:8000/api"
-)
+).rstrip("/")
+BASE_URL = _raw_url if _raw_url.endswith("/api") else f"{_raw_url}/api"
 
 
 def get_tickets(
